@@ -1,0 +1,60 @@
+/* TODO EL ASPECTO DE ESTA WEB SALE DE AQUÍ. Las vistas solo usan estos nombres. */
+
+/* 1. Los colores y medidas: modo claro */
+:root {
+    color-scheme: light;
+    --fuente: system-ui, sans-serif;
+    --fuente-titulos: system-ui, sans-serif;
+    --radio-sm: 6px; --radio-md: 10px; --radio-lg: 16px;
+    --c-background: #f4f4f5; --c-surface: #ffffff; --c-text: #18181b; --c-muted: #52525b; --c-border: #d4d4d8;
+    --c-primary: #a3e635; --c-on-primary: #18181b; --c-header: #18181b; --c-on-header: #ffffff;
+    --c-danger: #b91c1c; --c-success: #3f6212; --c-media: #27272a;
+    --c-muscle-main: #dc2626; --c-muscle-secondary: #f59e0b; --c-muscle-rest: #d4d4d8;
+}
+/* 2. Modo oscuro: solo cambian los colores */
+:root[data-modo="oscuro"] {
+    color-scheme: dark;
+    --c-background: #09090b; --c-surface: #18181b; --c-text: #f4f4f5; --c-muted: #a1a1aa; --c-border: #3f3f46;
+    --c-header: #000000; --c-danger: #fca5a5; --c-success: #bef264; --c-media: #3f3f46;
+    --c-muscle-main: #ef4444; --c-muscle-secondary: #fbbf24; --c-muscle-rest: #52525b;
+}
+
+/* 3. Las piezas */
+body { background: var(--c-background); color: var(--c-text); font-family: var(--fuente); }
+.titulo, h1, h2, h3 { font-family: var(--fuente-titulos); }
+.titulo { font-size: 1.5rem; font-weight: 700; }
+.app-header { background: var(--c-header); color: var(--c-on-header); }
+.app-nav a:hover { text-decoration: underline; }
+.app-nav-fin { margin-left: auto; }
+.logo { height: 2rem; width: auto; }
+.tarjeta { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radio-lg); }
+.campo { background: var(--c-surface); color: var(--c-text); border: 1px solid var(--c-muted); border-radius: var(--radio-md); }
+.campo:read-only:not(select):not([type="file"]) { background: var(--c-background); }
+.boton { display: inline-block; border: 1px solid currentColor; border-radius: var(--radio-md); cursor: pointer; }
+.boton-principal { background: var(--c-primary); color: var(--c-on-primary); border-color: var(--c-primary); font-weight: 600; }
+.boton-peligro { color: var(--c-danger); }
+.texto-suave { color: var(--c-muted); }
+.enlace { text-decoration: underline; }
+.aviso { background: var(--c-surface); border-left: 4px solid currentColor; border-radius: var(--radio-sm); }
+.aviso-error { color: var(--c-danger); }
+.aviso-bien { color: var(--c-success); }
+.etiqueta { border: 2px solid var(--c-border); border-radius: 999px; }
+.etiqueta-principal { border-color: var(--c-muscle-main); }
+.etiqueta-secundaria { border-color: var(--c-muscle-secondary); }
+.zona-media { background: var(--c-media); border-radius: var(--radio-md); }
+.tabla th { color: var(--c-muted); }
+.tabla tr { border-bottom: 1px solid var(--c-border); }
+.codigo { background: var(--c-media); color: #fff; border-radius: var(--radio-md); }
+:focus-visible { outline: 3px solid var(--c-text); outline-offset: 2px; }
+.app-header :focus-visible { outline-color: var(--c-on-header); }
+.app-header .campo :focus-visible, .app-header select:focus-visible { outline-color: var(--c-on-header); }
+/* Zona mínima para pulsar (WCAG 2.5.8): ningún tema puede encogerla */
+.boton, select.campo, input.campo { min-height: 1.75rem; }
+
+/* 4. El dibujo del cuerpo */
+.cuerpo-fondo { background: var(--c-background); border-radius: var(--radio-md); }
+.cuerpo-contorno { fill: var(--c-surface); stroke: var(--c-muted); }
+.musculo { fill: var(--c-muscle-rest); stroke: var(--c-surface); }
+.musculo-principal { fill: var(--c-muscle-main); }
+.musculo-secundario { fill: var(--c-muscle-secondary); }
+.musculo-neutro { opacity: 0.45; }

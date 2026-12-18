@@ -1,0 +1,6 @@
+/* Retoques sobre las clases de las webs. No toca ni una línea de PHP. */
+.app-nav { justify-content: center; }
+.app-nav-fin { margin-left: 0; }
+.titulo { text-transform: uppercase; letter-spacing: 0.08em; }
+.tarjeta { border-width: 2px; box-shadow: 4px 4px 0 var(--c-primary); }
+.app-header { border-bottom: 4px solid var(--c-primary); }

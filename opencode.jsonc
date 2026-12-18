@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  // La última regla que coincide gana.
+  "permissions": [
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "rm *", "effect": "deny" },
+    { "action": "edit", "resource": "*", "effect": "deny" },
+    { "action": "edit", "resource": "temas/*", "effect": "allow" },
+    { "action": "edit", "resource": "backend/revisores.py", "effect": "ask" },
+    { "action": "edit", "resource": "backend/probar_normas.py", "effect": "ask" },
+    { "action": "read", "resource": "*.env", "effect": "deny" }
+  ]
+}

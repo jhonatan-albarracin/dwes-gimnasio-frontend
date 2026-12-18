@@ -1,0 +1,667 @@
+{
+ "musculos": [
+  {
+   "id": 1,
+   "nombre": "Pecho",
+   "zona_svg": "chest"
+  },
+  {
+   "id": 2,
+   "nombre": "Abdominales",
+   "zona_svg": "abs"
+  },
+  {
+   "id": 3,
+   "nombre": "Oblicuos",
+   "zona_svg": "obliques"
+  },
+  {
+   "id": 4,
+   "nombre": "Bíceps",
+   "zona_svg": "biceps"
+  },
+  {
+   "id": 5,
+   "nombre": "Tríceps",
+   "zona_svg": "triceps"
+  },
+  {
+   "id": 6,
+   "nombre": "Hombros",
+   "zona_svg": "deltoids"
+  },
+  {
+   "id": 7,
+   "nombre": "Antebrazos",
+   "zona_svg": "forearm"
+  },
+  {
+   "id": 8,
+   "nombre": "Trapecio",
+   "zona_svg": "trapezius"
+  },
+  {
+   "id": 9,
+   "nombre": "Dorsal ancho",
+   "zona_svg": "upper-back"
+  },
+  {
+   "id": 10,
+   "nombre": "Espalda alta",
+   "zona_svg": "upper-back"
+  },
+  {
+   "id": 11,
+   "nombre": "Lumbares",
+   "zona_svg": "lower-back"
+  },
+  {
+   "id": 12,
+   "nombre": "Glúteos",
+   "zona_svg": "gluteal"
+  },
+  {
+   "id": 13,
+   "nombre": "Cuádriceps",
+   "zona_svg": "quadriceps"
+  },
+  {
+   "id": 14,
+   "nombre": "Isquiotibiales",
+   "zona_svg": "hamstring"
+  },
+  {
+   "id": 15,
+   "nombre": "Gemelos",
+   "zona_svg": "calves"
+  },
+  {
+   "id": 16,
+   "nombre": "Tobillos",
+   "zona_svg": "ankles"
+  },
+  {
+   "id": 17,
+   "nombre": "Pies",
+   "zona_svg": "feet"
+  }
+ ],
+ "ejercicios": [
+  {
+   "nombre": "Press de banca con barra",
+   "equipamiento": "Barra",
+   "instrucciones": "Túmbate en el banco. Baja la barra hasta el pecho. Empuja hasta estirar los brazos.",
+   "animacion": "0025",
+   "musculos": [
+    {
+     "id": 1,
+     "tipo": "principal"
+    },
+    {
+     "id": 5,
+     "tipo": "secundario"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Press de banca con mancuernas",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "Túmbate con una mancuerna en cada mano. Bájalas junto al pecho. Súbelas estirando los brazos.",
+   "animacion": "0289",
+   "musculos": [
+    {
+     "id": 1,
+     "tipo": "principal"
+    },
+    {
+     "id": 5,
+     "tipo": "secundario"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Aperturas con mancuernas",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "Túmbate con los brazos arriba. Ábrelos con los codos algo flexionados. Ciérralos sobre el pecho.",
+   "animacion": "0308",
+   "musculos": [
+    {
+     "id": 1,
+     "tipo": "principal"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Flexiones",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Apoya manos y pies con el cuerpo recto. Baja el pecho hacia el suelo. Empuja para subir.",
+   "animacion": "0662",
+   "musculos": [
+    {
+     "id": 1,
+     "tipo": "principal"
+    },
+    {
+     "id": 5,
+     "tipo": "secundario"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    },
+    {
+     "id": 2,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Dominadas",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Cuélgate con las palmas hacia delante. Sube hasta pasar la barbilla. Baja despacio.",
+   "animacion": "0652",
+   "musculos": [
+    {
+     "id": 9,
+     "tipo": "principal"
+    },
+    {
+     "id": 4,
+     "tipo": "secundario"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Dominadas supinas",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Cuélgate con las palmas hacia ti. Sube hasta pasar la barbilla. Baja despacio.",
+   "animacion": "1326",
+   "musculos": [
+    {
+     "id": 9,
+     "tipo": "principal"
+    },
+    {
+     "id": 4,
+     "tipo": "secundario"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Jalón en polea",
+   "equipamiento": "Polea",
+   "instrucciones": "Siéntate y agarra la barra. Tira de ella hacia el pecho. Vuelve controlando.",
+   "animacion": "0198",
+   "musculos": [
+    {
+     "id": 9,
+     "tipo": "principal"
+    },
+    {
+     "id": 4,
+     "tipo": "secundario"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Remo sentado en polea",
+   "equipamiento": "Polea",
+   "instrucciones": "Siéntate con la espalda recta. Lleva el agarre al abdomen. Estira los brazos despacio.",
+   "animacion": "0861",
+   "musculos": [
+    {
+     "id": 10,
+     "tipo": "principal"
+    },
+    {
+     "id": 4,
+     "tipo": "secundario"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Remo con barra",
+   "equipamiento": "Barra",
+   "instrucciones": "Inclina el tronco con la espalda recta. Lleva la barra al abdomen. Baja controlando.",
+   "animacion": "0027",
+   "musculos": [
+    {
+     "id": 10,
+     "tipo": "principal"
+    },
+    {
+     "id": 4,
+     "tipo": "secundario"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Remo con mancuerna a una mano",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "Apóyate en el banco. Sube la mancuerna hacia la cadera. Baja despacio.",
+   "animacion": "0292",
+   "musculos": [
+    {
+     "id": 10,
+     "tipo": "principal"
+    },
+    {
+     "id": 4,
+     "tipo": "secundario"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Sentadilla con barra",
+   "equipamiento": "Barra",
+   "instrucciones": "Coloca la barra sobre la espalda. Baja la cadera hasta que los muslos queden paralelos. Sube empujando con los pies.",
+   "animacion": "0043",
+   "musculos": [
+    {
+     "id": 12,
+     "tipo": "principal"
+    },
+    {
+     "id": 13,
+     "tipo": "secundario"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    },
+    {
+     "id": 15,
+     "tipo": "secundario"
+    },
+    {
+     "id": 2,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Sentadilla frontal",
+   "equipamiento": "Barra",
+   "instrucciones": "Coloca la barra delante, sobre los hombros. Baja con el tronco erguido. Sube empujando con los pies.",
+   "animacion": "0042",
+   "musculos": [
+    {
+     "id": 12,
+     "tipo": "principal"
+    },
+    {
+     "id": 13,
+     "tipo": "secundario"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    },
+    {
+     "id": 15,
+     "tipo": "secundario"
+    },
+    {
+     "id": 2,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Zancadas con mancuernas",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "Da un paso largo hacia delante. Baja hasta doblar las dos rodillas. Vuelve y cambia de pierna.",
+   "animacion": "0336",
+   "musculos": [
+    {
+     "id": 12,
+     "tipo": "principal"
+    },
+    {
+     "id": 13,
+     "tipo": "secundario"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    },
+    {
+     "id": 15,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Peso muerto",
+   "equipamiento": "Barra",
+   "instrucciones": "Agarra la barra con la espalda recta. Levántala estirando cadera y rodillas. Bájala pegada a las piernas.",
+   "animacion": "0032",
+   "musculos": [
+    {
+     "id": 12,
+     "tipo": "principal"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    },
+    {
+     "id": 11,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Peso muerto rumano",
+   "equipamiento": "Barra",
+   "instrucciones": "De pie con la barra. Lleva la cadera atrás y baja la barra por los muslos. Sube apretando glúteos.",
+   "animacion": "0085",
+   "musculos": [
+    {
+     "id": 12,
+     "tipo": "principal"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    },
+    {
+     "id": 11,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Puente de glúteos con barra",
+   "equipamiento": "Barra",
+   "instrucciones": "Túmbate con la barra sobre la cadera. Sube la cadera apretando glúteos. Baja despacio.",
+   "animacion": "1409",
+   "musculos": [
+    {
+     "id": 12,
+     "tipo": "principal"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    },
+    {
+     "id": 11,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Extensión de cuádriceps",
+   "equipamiento": "Máquina",
+   "instrucciones": "Siéntate en la máquina. Estira las rodillas. Baja controlando.",
+   "animacion": "0585",
+   "musculos": [
+    {
+     "id": 13,
+     "tipo": "principal"
+    },
+    {
+     "id": 14,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Curl femoral tumbado",
+   "equipamiento": "Máquina",
+   "instrucciones": "Túmbate boca abajo en la máquina. Lleva los talones hacia los glúteos. Vuelve despacio.",
+   "animacion": "0586",
+   "musculos": [
+    {
+     "id": 14,
+     "tipo": "principal"
+    },
+    {
+     "id": 15,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Elevación de gemelos",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "De pie, con los pies juntos. Ponte de puntillas. Baja los talones despacio.",
+   "animacion": "1373",
+   "musculos": [
+    {
+     "id": 15,
+     "tipo": "principal"
+    },
+    {
+     "id": 16,
+     "tipo": "secundario"
+    },
+    {
+     "id": 17,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Press de hombros sentado",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "Siéntate con las mancuernas a la altura de los hombros. Empuja hacia arriba. Baja controlando.",
+   "animacion": "0405",
+   "musculos": [
+    {
+     "id": 6,
+     "tipo": "principal"
+    },
+    {
+     "id": 5,
+     "tipo": "secundario"
+    },
+    {
+     "id": 10,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Elevaciones laterales",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "De pie con los brazos abajo. Súbelos hacia los lados hasta los hombros. Baja despacio.",
+   "animacion": "0334",
+   "musculos": [
+    {
+     "id": 6,
+     "tipo": "principal"
+    },
+    {
+     "id": 8,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Encogimientos con barra",
+   "equipamiento": "Barra",
+   "instrucciones": "De pie con la barra. Sube los hombros hacia las orejas. Bájalos despacio.",
+   "animacion": "0095",
+   "musculos": [
+    {
+     "id": 8,
+     "tipo": "principal"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Curl de bíceps con barra",
+   "equipamiento": "Barra",
+   "instrucciones": "De pie, con los codos pegados al cuerpo. Sube la barra flexionando los brazos. Baja despacio.",
+   "animacion": "0031",
+   "musculos": [
+    {
+     "id": 4,
+     "tipo": "principal"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Curl martillo",
+   "equipamiento": "Mancuernas",
+   "instrucciones": "Mancuernas con las palmas enfrentadas. Flexiona los codos. Baja controlando.",
+   "animacion": "0313",
+   "musculos": [
+    {
+     "id": 4,
+     "tipo": "principal"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Extensión de tríceps en polea",
+   "equipamiento": "Polea",
+   "instrucciones": "De pie frente a la polea, codos pegados. Empuja hacia abajo hasta estirar. Vuelve despacio.",
+   "animacion": "0201",
+   "musculos": [
+    {
+     "id": 5,
+     "tipo": "principal"
+    },
+    {
+     "id": 7,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Fondos de tríceps",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Sostente en las paralelas. Baja doblando los codos. Empuja para subir.",
+   "animacion": "0814",
+   "musculos": [
+    {
+     "id": 5,
+     "tipo": "principal"
+    },
+    {
+     "id": 1,
+     "tipo": "secundario"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Crunch abdominal",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Túmbate con las rodillas dobladas. Despega los hombros del suelo. Baja despacio.",
+   "animacion": "0274",
+   "musculos": [
+    {
+     "id": 2,
+     "tipo": "principal"
+    }
+   ]
+  },
+  {
+   "nombre": "Sit-up 3/4",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Túmbate con las rodillas dobladas. Sube el tronco tres cuartas partes. Baja controlando.",
+   "animacion": "0001",
+   "musculos": [
+    {
+     "id": 2,
+     "tipo": "principal"
+    },
+    {
+     "id": 11,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Giro ruso",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Siéntate con el tronco algo inclinado. Gira hacia un lado. Gira hacia el otro.",
+   "animacion": "0687",
+   "musculos": [
+    {
+     "id": 2,
+     "tipo": "principal"
+    },
+    {
+     "id": 3,
+     "tipo": "secundario"
+    }
+   ]
+  },
+  {
+   "nombre": "Plancha frontal con giro",
+   "equipamiento": "Peso corporal",
+   "instrucciones": "Ponte en plancha. Gira el cuerpo levantando un brazo. Vuelve y cambia de lado.",
+   "animacion": "0464",
+   "musculos": [
+    {
+     "id": 2,
+     "tipo": "principal"
+    },
+    {
+     "id": 3,
+     "tipo": "secundario"
+    },
+    {
+     "id": 6,
+     "tipo": "secundario"
+    }
+   ]
+  }
+ ]
+}
